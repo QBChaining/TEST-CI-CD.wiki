@@ -1,5 +1,5 @@
 REF : https://docs.github.com/en/actions   
-도움 받은 고마운 팀원 링크 : https://github.com/QBChaining/QBChaining-BE/issues/95#issue-1368637703   
+상돈님 가이드 : https://github.com/QBChaining/QBChaining-BE/issues/95#issue-1368637703   
 
 ***
 
