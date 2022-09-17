@@ -14,7 +14,7 @@ REF : https://docs.github.com/en/actions
 
 ### Why gihhub actions?
 * **저희 프로젝트는 규모가 크지않아 GitHub Actions가 적합하다고 판단하였습니다.**   
-Jenkins와 GitHub Actions는 CI / CD 를 궁금해본 사람이라면 쉽게 알 수 있는 키워드 입니다.   
+   Jenkins와 GitHub Actions는 CI / CD 를 궁금해본 사람이라면 쉽게 알 수 있는 키워드 입니다.   
 Jenkins 같은 경우를 보았을때 장점은 CI / CD 역할을 그대로 가지고 있으며 규모가 작은 프로젝트의 경우, 설정하는데 리소스 낭비가 발생할 수 있다는 부분이 눈에 띄게 되어 규모가 크지 않은  저희 프로젝트에는 부적합하다 생각하였습니다.
 
 
