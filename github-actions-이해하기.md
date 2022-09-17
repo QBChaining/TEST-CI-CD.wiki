@@ -4,8 +4,16 @@ REF : https://docs.github.com/en/actions
 ***
 
 ### CI / CD 구현 이유
-* 코드의 잦은 수정과 배포 후 뒤늦은 에러 발견은 협업에서의 아주 부정적인 요소로 느낌
-잦은 배포의 번거로움을 해소하기 위해 CI / CD 구현 결정
+* 코드의 잦은 수정과 배포 후 뒤늦은 에러 발견은 협업에서의 아주 부정적인 요소로 느낌   
+위와 같은 이유를 개선하기 위하여 CI / CD 구현을 진행하였습니다.
+
+### 선택지
+* Jenkins
+
+* AWS Codepipeline
+
+* GitHub Actions
+
 ***
 
 
