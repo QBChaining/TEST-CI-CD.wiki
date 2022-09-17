@@ -10,9 +10,21 @@ REF : https://docs.github.com/en/actions
 ### 선택지
 * Jenkins
 
-* AWS Codepipeline
-
 * GitHub Actions
+
+### Why gihhub actions?
+Jenkins와 GitHub Actions는 CI / CD 를 궁금해본 사람이라면 쉽게 알 수 있는 키워드 입니다.   
+Jenkins 같은 경우를 보았을때 장점은 CI / CD 역할을 그대로 가지고 있으며
+규모가 작은 프로젝트의 경우, 설정하는데 리소스 낭비가 발생할 수 있다는 부분이 눈에 띄게 되어 규모가 크지 않은 저희 프로젝트에는 GitHub Actions가 적합하다고 판단하였습니다.
+
+
+Jenkins는 . Jenkins는 빌드, 테스트, 배포와 관련된 소프트웨어 개발 부분을 자동화하고, 지속적인 통합과 지속적인 배포를 제공하는 데 도움을 줍니다. 
+
+Github Actions 의 가장 큰 이점은 Github 과의 연계성이라고 생각합니다.   
+
+대부분의 프로젝트가 Github 저장소를 활용하고 있기 때문에 별다른 세팅 없이도 쉽게 이용할 수 있습니다.
+ Github Actions 은 별다른 툴을 설치하지 않아도 Github Repository 에서 바로 사용할 수 있다는 장점이 있습니다.
+GitHub Actions는 GitHub이 완전 관리하는 서비스이기 때문에, 워크플로우를 실행하기 위해 인프라를 어떻게 확장할지, 어떻게 운영할지 몰라도 됩니다.
 
 ***
 
