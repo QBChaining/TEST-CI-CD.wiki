@@ -3,6 +3,12 @@ REF : https://docs.github.com/en/actions
 
 ***
 
+### CI / CD 구현 이유
+* 코드의 잦은 수정과 배포 후 뒤늦은 에러 발견은 협업에서의 아주 부정적인 요소로 느낌
+잦은 배포의 번거로움을 해소하기 위해 CI / CD 구현 결정
+***
+
+
 ### GitHub 작업의 구성 요소
 Github Action을 이해하기 위해서 알아야 하는 개념은 Workflow, Event, Job, Step, Action, Runner 등이 있음
 * Workflow   
