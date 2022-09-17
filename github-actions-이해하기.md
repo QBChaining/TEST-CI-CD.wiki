@@ -1,5 +1,8 @@
 REF : https://docs.github.com/en/actions   
-도움 받은 고마운 팀원 링크 : https://github.com/QBChaining/QBChaining-BE/issues/95#issue-1368637703
+도움 받은 고마운 팀원 링크 : https://github.com/QBChaining/QBChaining-BE/issues/95#issue-1368637703   
+
+***
+
 ### GitHub 작업의 구성 요소
 Github Action을 이해하기 위해서 알아야 하는 개념은 Workflow, Event, Job, Step, Action, Runner 등이 있음
 * Workflow   
