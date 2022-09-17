@@ -15,7 +15,8 @@ REF : https://docs.github.com/en/actions
 ### Why gihhub actions?
 Jenkins와 GitHub Actions는 CI / CD 를 궁금해본 사람이라면 쉽게 알 수 있는 키워드 입니다.   
 Jenkins 같은 경우를 보았을때 장점은 CI / CD 역할을 그대로 가지고 있으며 규모가 작은 프로젝트의 경우,   
-설정하는데 리소스 낭비가 발생할 수 있다는 부분이 눈에 띄게 되어 규모가 크지 않은 **저희 프로젝트에는 GitHub Actions가 적합하다고 판단**하였습니다.
+설정하는데 리소스 낭비가 발생할 수 있다는 부분이 눈에 띄게 되어 규모가 크지 않은    
+**저희 프로젝트에는 GitHub Actions가 적합하다고 판단**하였습니다.
 
 
 Jenkins는 . Jenkins는 빌드, 테스트, 배포와 관련된 소프트웨어 개발 부분을 자동화하고, 지속적인 통합과 지속적인 배포를 제공하는 데 도움을 줍니다. 
